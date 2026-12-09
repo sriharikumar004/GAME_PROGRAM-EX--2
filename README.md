@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EX--2
 
-# NAME: AJAY KARTHICK R
-# REGISTER NO: 212225230007
+# NAME: SRIHARIKUMAR K
+# REGISTER NO: 212225230273
 ## Create a player movement using character, collectable, player health and score
 
 ## Aim
